@@ -2,9 +2,9 @@
 2. Material integration
 3. Add tabs
 
-  3.1 Add clients tab
+   Add clients tab
+   Add disabled documents tab
 
-3.2 Add disabled documents tab
 4. List clients
 4.1 Add repository
 4.2 Add expansion panel
