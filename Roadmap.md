@@ -1,5 +1,3 @@
-# Roadmap
-
 1. ~~Empty angular electron app~~
 2. Material integration
 3. Left hamburger menu
