@@ -33,3 +33,7 @@
    Open dialog
 
    Add form
+
+8. Import clients from Quickbooks
+
+   Retrieve token with OAuth2
